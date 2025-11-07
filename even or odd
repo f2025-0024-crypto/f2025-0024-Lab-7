@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+void checkEvenOdd(int n)
+{
+   if(n%2==0) 
+   cout<<n<<" is Even";
+   else
+   cout<<n<<" is Odd";
+}
+int main()
+{
+    int num;
+    do{
+    cout<<"\nEnter the number: ";
+    cin>>num;
+    if(num!=0)
+    {
+    checkEvenOdd(num);
+    }
+    }while(num!=0);
+    return 0;
+}
